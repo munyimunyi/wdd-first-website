@@ -1,0 +1,26 @@
+/* file: style.css */
+
+body {
+	background-image: url('../images/backgrounds/candyBackground.jpg');
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: auto;
+	background-color: #644067;
+	color: #000000;
+}
+
+img {
+	height: 250px;
+	width: 250px;
+	padding-left: 5px;
+}
+
+h1 {
+	text-align: center;
+}
+
+.justify-row {
+	display: flex;
+	justify-content: flex-start;
+	flex-direction: row;
+}
